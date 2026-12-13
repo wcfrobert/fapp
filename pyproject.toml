@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "fapp"
-version = "1.0.1"
+version = "1.0.2"
 license = "MIT"
 license-files = ["LICENSE", "DISCLAIMER.md"]
 authors = [
